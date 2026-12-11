@@ -51,7 +51,7 @@ npm ci
 LANG=en_US.UTF-8 bundle exec jekyll serve --host 127.0.0.1 --port 4000
 ```
 
-Open `http://127.0.0.1:4000/personal_website_zzz/`. Keep the configured base URL for project-site previews.
+Open `http://127.0.0.1:4000/`. The empty base URL matches the public account-root site.
 
 For this workstation session, temporary Ruby was installed under `/private/tmp/academic-ruby`; gems are ignored under `vendor/bundle`. If that temporary environment still exists:
 
@@ -61,7 +61,7 @@ PATH=/private/tmp/academic-ruby/bin:$PATH LANG=en_US.UTF-8 BUNDLE_PATH=vendor/bu
 
 ## GitHub Pages deployment
 
-The existing remote is `git@github.com:yolandazzz13/personal_website_zzz.git`. Configuration uses `url: https://yolandazzz13.github.io` and `baseurl: /personal_website_zzz`. The intended public URL is `https://yolandazzz13.github.io/personal_website_zzz/`.
+The existing remote is `git@github.com:yolandazzz13/yolandazzz13.github.io.git`. Configuration uses `url: https://yolandazzz13.github.io` and `baseurl: ""`. The intended public URL is `https://yolandazzz13.github.io/`.
 
 The retained deployment workflow builds Jekyll on main/master pushes, validates pull requests without deploying, and publishes `_site` to `gh-pages`. The workflow explicitly requests the write permission it needs. GitHub Pages should use **Settings → Pages → Deploy from a branch → gh-pages / (root)**, as documented in `docs/INSTALL.md`. Subsequent pushes to `main` rebuild and publish the site automatically.
 
