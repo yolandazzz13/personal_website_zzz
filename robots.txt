@@ -1,4 +1,4 @@
 User-agent: *
 Disallow:
 
-Sitemap: https://yolandazzz13.github.io/personal_website_zzz/sitemap.xml
+Sitemap: https://yolandazzz13.github.io/sitemap.xml
