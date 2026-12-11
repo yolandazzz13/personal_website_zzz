@@ -1,0 +1,44 @@
+// Keep personal styling separate from al-folio’s core partials.
+:root {
+  // Muted lavender from the reference, deepened for text on white.
+  --global-theme-color: #7b66a4;
+  --global-hover-color: #69558e;
+  --global-highlight-color: #8f7bb7;
+}
+
+html[data-theme="dark"] {
+  --global-theme-color: #b4a0d7;
+  --global-hover-color: #c7b6e3;
+  --global-highlight-color: #b4a0d7;
+}
+
+body,
+button,
+input,
+select,
+textarea {
+  font-family: "Lora", Georgia, serif;
+}
+
+body {
+  font-weight: 400;
+  line-height: 1.65;
+}
+
+::selection {
+  background: rgba(143, 123, 183, 0.22);
+}
+
+html[data-theme="dark"] ::selection {
+  background: rgba(180, 160, 215, 0.3);
+}
+
+// Emphasize the preferred name consistently without changing name metadata.
+.name-first,
+.name-last {
+  font-weight: 400;
+}
+
+.name-nickname {
+  font-weight: 700;
+}

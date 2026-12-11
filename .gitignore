@@ -1,6 +1,7 @@
 _site
 .bundle
 .DS_store
+.DS_Store
 .idea
 .jekyll-cache
 .jekyll-metadata
@@ -19,3 +20,22 @@ vendor
 # Python bytecode from bin/ helper scripts
 __pycache__/
 *.pyc
+
+# Private reference materials never belong in this website repository.
+private/
+reference-materials/
+application/
+tmp/
+*.docx
+*.tex
+*.aux
+*.log
+*.out
+*.synctex.gz
+
+output/
+
+# Keep original photo files local; publish only the web-ready copies.
+assets/img/Untitled-1 (dragged).tiff
+assets/img/WechatIMG286271.jpg
+assets/img/WechatIMG1693.jpg
